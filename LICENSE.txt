@@ -1,0 +1,29 @@
+SliceLite firmware - free licence
+Copyright (c) 2026 VA3MW. All rights reserved.
+
+DRAFT - to be checked by a lawyer before publishing.
+
+1. Free to use. You may install and use the SliceLite firmware on any number
+   of your own displays, for personal or club use, at no charge.
+
+2. Sharing. You may give the unmodified firmware to others free of charge, as
+   long as this licence and the third-party notices go with it. You may not
+   sell it, rent it, or bundle it with something you sell, without written
+   permission.
+
+3. No changes. You may not modify, decompile, disassemble or reverse-engineer
+   the firmware, except as far as the law or a third-party licence listed in
+   NOTICES.txt expressly allows it.
+
+4. Third-party parts. The firmware contains software written by others, under
+   their own licences (see NOTICES.txt). Nothing in this licence limits your
+   rights under those licences.
+
+5. No warranty. The firmware is provided "as is", without warranty of any
+   kind. It only reads your radio and never changes its settings, but you use
+   it at your own risk. In no event shall the author be liable for any claim,
+   damages or other liability arising from its use.
+
+6. Trademarks. FlexRadio, SmartSDR and Aurora are trademarks of FlexRadio
+   Systems; Waveshare is a trademark of its owner. SliceLite is an independent
+   project, not made, endorsed or supported by them.
